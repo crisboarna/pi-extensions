@@ -268,7 +268,7 @@
 	{
 		"id": "release-verify-accepts-any-command-source",
 		"file": "scripts/release/verify-published.ts",
-		"find": "else if (found.source !== `npm:${published.name}`)",
+		"find": "else if (found.source !== `npm:${published.name}` && found.source !== `npm:${where}`)",
 		"replace": "else if (false)",
 		"tests": ["test/verify-published.test.ts"]
 	},
