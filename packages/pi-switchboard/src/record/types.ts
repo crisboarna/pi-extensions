@@ -8,17 +8,7 @@ export const PROFILE_TYPE = "pi-switchboard.profile";
 export type ProfileSource = "model" | "manual-session" | "manual-global" | "project" | "match" | "default";
 
 export type DecisionKind =
-	| "classified"
-	| "fallback"
-	| "pinned"
-	| "dry-run"
-	| "held"
-	| "escalated"
-	| "failover"
-	| "borrowed"
-	| "direct"
-	| "launch-tier"
-	| "inactive";
+	"classified" | "fallback" | "pinned" | "dry-run" | "held" | "escalated" | "failover" | "borrowed" | "direct" | "launch-tier" | "inactive";
 
 export interface CandidateRecord {
 	member: string;

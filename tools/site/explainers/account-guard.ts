@@ -20,8 +20,7 @@ export interface GuardQuestion {
 }
 
 export type GuardAnswer =
-	| { ok: true; text: string; zone: string | undefined; rule: number | undefined; verdict: "match" | "block" }
-	| { ok: false; errors: string[] };
+	{ ok: true; text: string; zone: string | undefined; rule: number | undefined; verdict: "match" | "block" } | { ok: false; errors: string[] };
 
 export function explainGuard({ configText, directory, remotes, provider, source, home }: GuardQuestion): GuardAnswer {
 	const parsed = parseConfig(configText.trim() === "" ? undefined : configText);
