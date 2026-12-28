@@ -55,10 +55,10 @@
 		"@biomejs/biome": "2.6.11",
 		"@changesets/changelog-github": "2.0.1",
 		"@changesets/cli": "3.2.0",
-		"@earendil-works/pi-agent-core": "1.10.0",
-		"@earendil-works/pi-ai": "1.10.0",
-		"@earendil-works/pi-coding-agent": "1.10.0",
-		"@earendil-works/pi-tui": "1.10.0",
+		"@earendil-works/pi-agent-core": "1.11.0",
+		"@earendil-works/pi-ai": "1.11.0",
+		"@earendil-works/pi-coding-agent": "1.11.0",
+		"@earendil-works/pi-tui": "1.11.0",
 		"@types/node": "26.6.12",
 		"@webcontainer/api": "1.6.4",
 		"@webcontainer/snapshot": "0.1.0",
@@ -71,7 +71,7 @@
 		"marked": "18.4.1",
 		"pi-powerline-footer": "0.22.0",
 		"pi-subagents": "0.90.0",
-		"typebox": "1.4.10",
+		"typebox": "1.4.11",
 		"typescript": "7.0.2"
 	},
 	"overrides": {
