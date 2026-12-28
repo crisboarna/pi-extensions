@@ -67,12 +67,12 @@
 		"ajv": "8.20.0",
 		"husky": "9.1.7",
 		"jiti": "2.7.0",
-		"markdownlint-cli2": "0.24.2",
-		"marked": "18.4.1",
+		"markdownlint-cli2": "0.25.0",
+		"marked": "18.4.2",
 		"pi-powerline-footer": "0.22.0",
-		"pi-subagents": "0.90.0",
+		"pi-subagents": "0.91.0",
 		"typebox": "1.4.10",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"overrides": {
 		"katex": "0.18.11",
